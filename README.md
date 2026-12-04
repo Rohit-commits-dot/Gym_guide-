@@ -22,4 +22,4 @@ Open the link in Safari > Share button > Add to Home Screen > Add.
 Chrome or Edge > install icon at the right end of the address bar.
 
 ## After updating files
-Change CACHE = "gymplan-v1" in sw.js to gymplan-v2 so phones fetch the new version.
+Change CACHE = "gymplan-v2" in sw.js to gymplan-v2 so phones fetch the new version.

@@ -65,7 +65,7 @@ html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
 }
 </style></head><body><div class="wrap">
 <div class="hero"><small>30-DAY PROGRAM</small><h1>Train. Eat. Transform.</h1><p>Day-by-day workouts, every muscle group, cardio, warm-ups, a diet tracker and a weight plan, all in one place.</p><div class="chips"><span>51 exercises</span><span>30 days</span><span>Diet tracker</span><span>Weight plan</span></div><button id="inst" hidden>⬇ Install app</button></div>
-<div class="box" id="st" hidden></div>
+<div class="box" id="ih" hidden></div><div class="box" id="st" hidden></div>
 <div id="nav"></div><div id="sub"></div><div id="main"></div></div>
 <script>
 var E=[
@@ -312,9 +312,18 @@ var t=[[100,1],[95,2],[90,4],[85,6],[80,8],[75,10],[70,12],[65,15],[60,20]].map(
 $("r3").innerHTML=`Estimated 1RM: <b>${a.toFixed(1)} kg</b> (Epley ${e.toFixed(1)}, Brzycki ${b.toFixed(1)}).<div class="tw"><table>${t}</table></div>`}
 function cIBW(){var m=$("is").value=="m",h=+$("ih").value;if(!h)return;var inch=h/2.54,d=(m?50:45.5)+2.3*Math.max(0,inch-60),q=h/100;
 $("r4").innerHTML=`Devine formula: <b>${d.toFixed(1)} kg</b>.<br>Healthy BMI range (18.5 to 24.9): <b>${(18.5*q*q).toFixed(1)} to ${(24.9*q*q).toFixed(1)} kg</b>.`}
-var DP=null;window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();DP=e;$("inst").hidden=false});
-$("inst").onclick=function(){if(DP){DP.prompt();DP=null;$("inst").hidden=true}};
-if(/iphone|ipad|ipod/i.test(navigator.userAgent)&&!window.navigator.standalone){$("inst").hidden=false;$("inst").onclick=function(){alert("On iPhone: tap the Share button in Safari, then choose Add to Home Screen.")}}
+var DP=null,IOS=/iphone|ipad|ipod/i.test(navigator.userAgent),SA=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();DP=e});
+window.addEventListener("appinstalled",function(){$("ih").hidden=false;$("ih").innerHTML="<b>Installed!</b> Open GymPlan from your home screen or app drawer.";$("inst").hidden=true});
+if(SA)$("inst").hidden=true;else $("inst").hidden=false;
+$("inst").onclick=function(){if(DP){DP.prompt();DP.userChoice.then(function(){DP=null});return}diag()};
+function diag(){var ih=$("ih");ih.hidden=false;ih.innerHTML="Checking install requirements...";
+var ok=function(u){return fetch(u,{cache:"no-store"}).then(function(x){return x.ok},function(){return false})};
+var sw=("serviceWorker" in navigator)?navigator.serviceWorker.getRegistration().then(function(x){return!!x},function(){return false}):Promise.resolve(false);
+Promise.all([ok("manifest.json"),ok("icons/icon-192.png"),ok("icons/icon-512.png"),sw]).then(function(v){var https=location.protocol=="https:"||location.hostname=="localhost",row=function(t,g){return(g?"✅ ":"❌ ")+t+"<br>"};
+ih.innerHTML="<b>Install check</b><br>"+row("Opened over https (GitHub Pages link, not a file)",https)+row("manifest.json found",v[0])+row("icons found",v[1]&&v[2])+row("Service worker running",v[3])+
+"<br><b>How to install:</b><br>"+(IOS?"iPhone: open this page in <b>Safari</b>, tap the Share button, then <b>Add to Home Screen</b>.":"Android: open this page in <b>Chrome</b>, tap the menu (three dots), then <b>Install app</b> or <b>Add to Home screen</b>.")+
+"<br><span class='k'>If you do not see the option: reload the page once, wait 10 seconds, and try again. Apps like WhatsApp, Instagram or a chat preview cannot install it, so open the link in Chrome or Safari. Any ❌ above means that file was not uploaded to GitHub: upload it and reload.</span>"})}
 if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
 go();
 </script></body></html>

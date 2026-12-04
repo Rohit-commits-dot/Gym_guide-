@@ -2,6 +2,7 @@
   "name": "Gym, Diet and Weight Plan",
   "short_name": "GymPlan",
   "description": "30-day gym plan, exercises, cardio, diet tracker, meal planner and calculators.",
+  "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
