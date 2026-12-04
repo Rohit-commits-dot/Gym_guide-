@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complete Gym, Diet and Weight Plan</title>
+<style>
+:root{--bg:#0c0e13;--cd:#161923;--cd2:#1e2230;--tx:#f2f4f8;--mu:#98a1b3;--ac:#ff6a3d;--ac2:#ff3d81;--ln:#262b3a;--gn:#34d399}
+@media (prefers-color-scheme:light){:root{--bg:#f2f3f8;--cd:#fff;--cd2:#eef0f6;--tx:#14171f;--mu:#667085;--ln:#e2e5ee}}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 500px at 85% -10%,rgba(255,61,129,.16),transparent 60%),radial-gradient(900px 500px at -10% 0%,rgba(255,106,61,.16),transparent 55%),var(--bg);background-attachment:fixed;color:var(--tx);font:15px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:16px 16px 60px}
+.hero{border-radius:24px;padding:26px 24px;margin-bottom:14px;background:linear-gradient(120deg,#ff6a3d 0%,#ff3d81 55%,#7c3aed 100%);color:#fff;position:relative;overflow:hidden;box-shadow:0 18px 50px -18px rgba(255,61,129,.55)}
+.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,.14)}
+.hero small{letter-spacing:.18em;font-weight:700;opacity:.9;font-size:12px}
+.hero h1{margin:6px 0 8px;font-size:clamp(26px,5vw,40px);line-height:1.1;font-weight:800}
+.hero p{margin:0 0 14px;opacity:.92;max-width:640px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:rgba(255,255,255,.2);backdrop-filter:blur(6px);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+#nav{position:sticky;top:0;z-index:10;display:flex;gap:8px;overflow-x:auto;padding:10px 4px;margin:0 -4px 8px;background:linear-gradient(var(--bg) 70%,transparent);scrollbar-width:none}
+#nav::-webkit-scrollbar{display:none}
+#nav button{white-space:nowrap;border-radius:999px;padding:9px 16px;font-weight:600}
+h2{font-size:19px;margin:22px 0 10px;font-weight:700}h3{margin:0;font-size:17px;font-weight:700}
+.s,.k{color:var(--mu);font-size:13px}.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button,.b{font:inherit;font-size:14px;border:1px solid var(--ln);background:var(--cd);color:var(--tx);border-radius:12px;padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-block;transition:.18s}
+button:hover,.b:hover{transform:translateY(-1px);border-color:var(--ac)}
+button.on{background:linear-gradient(120deg,var(--ac),var(--ac2));border-color:transparent;color:#fff;box-shadow:0 8px 20px -8px rgba(255,61,129,.7)}
+.d{min-width:42px;padding:7px 8px;text-align:center}.d.r{opacity:.5}
+.y{background:linear-gradient(120deg,#ff3b30,#d90429);border-color:transparent;color:#fff}
+.box{background:var(--cd);border:1px solid var(--ln);border-radius:18px;padding:14px 18px;margin:12px 0;box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:16px}
+.c{background:var(--cd);border:1px solid var(--ln);border-radius:20px;padding:12px 12px 14px;transition:.2s;box-shadow:0 12px 32px -20px rgba(0,0,0,.7)}
+.c:hover{transform:translateY(-4px);border-color:rgba(255,106,61,.55)}
+.ph{position:relative;aspect-ratio:3/2;border-radius:14px;overflow:hidden;margin-bottom:10px;display:grid;place-items:center;background:linear-gradient(135deg,hsl(var(--h) 75% 46%),hsl(calc(var(--h) + 45) 70% 28%))}
+.ph svg{width:52%;stroke:#fff;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:3.5;opacity:.92;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph:after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(0,0,0,.45));pointer-events:none}
+.m{color:var(--ac);font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;margin:3px 0 6px}
+.q{display:inline-block;background:var(--cd2);border-radius:999px;padding:3px 10px;font-size:12px;margin:2px 4px 2px 0;font-weight:600}
+.tip{margin:8px 0 2px;padding:9px 11px;border-radius:12px;background:var(--cd2);font-size:13.5px;border-left:3px solid var(--ac)}
+.lk{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.lk a{font-size:13px;padding:7px 12px;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--ln);padding:8px 6px;text-align:left}
+input,select{font:inherit;padding:9px 11px;border:1px solid var(--ln);border-radius:12px;background:var(--cd2);color:var(--tx);width:100%}
+.f{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}.f label{font-size:12px;color:var(--mu);font-weight:600}
+.bar{height:12px;background:var(--cd2);border-radius:8px;overflow:hidden;margin:4px 0 10px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#34d399,#22d3ee);border-radius:8px}
+.lt{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;word-break:break-all}.lt a{color:var(--ac)}
+.ph .pn{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:10px;color:#fff;font-weight:700;font-size:15px;opacity:.85}
+.ph img.fr{background:#fff;z-index:1}.ph img.f2{z-index:2;animation:fl 1.8s step-end infinite}@keyframes fl{0%{opacity:1}50%{opacity:0}}
+.ph:after{z-index:3}.vid iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin-top:10px;display:block}
+details.steps{margin-top:8px;font-size:13.5px}details.steps summary{cursor:pointer;font-weight:700;color:var(--ac)}details.steps ol{margin:6px 0 0;padding-left:20px}details.steps li{margin:3px 0}
+</style></head><body><div class="wrap">
+<div class="hero"><small>30-DAY PROGRAM</small><h1>Train. Eat. Transform.</h1><p>Day-by-day workouts, every muscle group, cardio, warm-ups, a diet tracker and a weight plan, all in one place.</p><div class="chips"><span>51 exercises</span><span>30 days</span><span>Diet tracker</span><span>Weight plan</span></div></div>
+<div class="box" id="st" hidden></div>
+<div id="nav"></div><div id="sub"></div><div id="main"></div></div>
+<script>
+var E=[
+["bench","Barbell bench press","Barbell + bench","Chest","Eyes under bar, shoulder blades pinched, feet flat. Lower to mid-chest, press up. Use a spotter for heavy sets."],
+["incl","Incline dumbbell press","Dumbbells + incline bench","Chest","Bench at 30-45 degrees. Press up and slightly together, lower until elbows are just below the bench."],
+["cpm","Chest press machine","Machine","Chest","Handles at mid-chest, back on pad. Push until straight, return slowly, keep shoulders down."],
+["dbp","Flat dumbbell press","Dumbbells + bench","Chest","Elbows about 45 degrees from body, full stretch at bottom, press together at the top."],
+["fly","Dumbbell fly","Dumbbells + bench","Chest","Slight elbow bend, open arms to a stretch, hug a barrel to close. Keep it light."],
+["cab","Cable crossover","Cable machine","Chest","Step forward, slight lean, bring hands together in front of chest, squeeze 1 sec."],
+["pec","Pec deck fly","Machine","Chest","Elbows at chest height, bring pads together, control the return."],
+["push","Push-up","Bodyweight","Chest","Hands under shoulders, body straight, chest to floor, push away. Start on knees if needed."],
+["dl","Deadlift","Barbell","Back","Bar over mid-foot, back flat, push the floor away, stand tall, lower along your legs."],
+["pu","Assisted pull-up","Assisted pull-up machine","Back","Palms away, pull chin over the bar, lower fully. No kicking."],
+["lpd","Lat pulldown","Lat pulldown machine","Back","Thighs locked under pad, lean back slightly, pull bar to upper chest, elbows down. Never behind the neck."],
+["brow","Barbell bent-over row","Barbell","Back","Hinge to about 45 degrees, back flat, pull bar to lower ribs, squeeze shoulder blades."],
+["row","Seated cable row","Cable row machine","Back","Sit tall, pull handle to belly button, squeeze blades 1 sec, do not rock."],
+["dbr","One-arm dumbbell row","Dumbbell + bench","Back","Back flat, pull dumbbell to hip, elbow close to body, lower fully."],
+["sap","Straight-arm pulldown","Cable machine","Back","Arms nearly straight, sweep bar to thighs, feel the lats. Light weight."],
+["hyp","Back extension","Hyperextension bench","Back","Hinge at hips, neutral back, rise to a straight line, do not over-arch."],
+["ohp","Overhead barbell press","Barbell","Shoulders","Brace core, press straight overhead, head moves through, lower to collarbone."],
+["dsp","Dumbbell shoulder press","Dumbbells","Shoulders","Elbows slightly forward, press up, lower to ear level."],
+["msp","Shoulder press machine","Machine","Shoulders","Handles at shoulder height, press up, do not arch your back."],
+["lat","Lateral raise","Dumbbells","Shoulders","Slight elbow bend, raise to shoulder height, lower in 2-3 sec, no swinging."],
+["face","Face pull","Cable + rope","Shoulders","Rope at face height, pull to forehead, elbows high, squeeze blades."],
+["rdf","Rear delt fly","Dumbbells or pec deck","Shoulders","Hinge forward, raise arms out to sides, squeeze rear shoulders."],
+["fr","Front raise","Dumbbells","Shoulders","Raise to eye level with straight arms, lower with control."],
+["arn","Arnold press","Dumbbells","Shoulders","Start palms facing you, rotate outward as you press, reverse on the way down."],
+["bcurl","Barbell curl","Barbell","Biceps","Elbows fixed at sides, curl up, squeeze, lower slowly."],
+["idc","Incline dumbbell curl","Dumbbells + incline bench","Biceps","Lie back at 45 degrees, arms hang behind body for a deep stretch, curl up."],
+["ham","Hammer curl","Dumbbells","Biceps","Palms facing each other, curl to shoulder, elbows still."],
+["prc","Preacher curl","Preacher bench + EZ bar","Biceps","Arms on the pad, lower to near straight, curl up smoothly."],
+["ccur","Cable curl","Cable machine","Biceps","Elbows at sides, constant tension, squeeze at the top."],
+["conc","Concentration curl","Dumbbell","Biceps","Seated, elbow on inner thigh, slow curl and squeeze."],
+["cgb","Close-grip bench press","Barbell + bench","Triceps","Hands shoulder width, elbows tucked, lower to lower chest, press."],
+["dip","Dips","Dip bars or assisted dip machine","Triceps","Torso upright, lower until elbows are 90 degrees, press up. Use assistance if needed."],
+["skc","Skull crusher","EZ bar + bench","Triceps","Lower the bar toward your forehead with elbows fixed, then extend."],
+["tri","Triceps pushdown","Cable + rope","Triceps","Elbows pinned to sides, push down, spread the rope, return slowly."],
+["ove","Overhead dumbbell extension","Dumbbell","Triceps","Both hands on one dumbbell, lower behind head, extend up."],
+["bdp","Bench dips","Bench","Triceps","Hands on bench edge, lower to 90 degrees, press up. Easier option."],
+["squat","Barbell squat","Squat rack + barbell","Legs","Bar on upper back, thighs parallel, drive through heels, chest up. Start with an empty bar."],
+["lp","Leg press","Leg press machine","Legs","Feet shoulder width, knees about 90 degrees, press without locking, back on the seat."],
+["rdl","Romanian deadlift","Barbell or dumbbells","Legs","Hips back, bar slides down thighs, back flat, squeeze glutes to stand."],
+["bss","Bulgarian split squat","Dumbbells + bench","Legs","Rear foot on bench, lower straight down, front knee tracks over toes."],
+["lunge","Walking lunge","Dumbbells","Legs","Long step, torso upright, back knee near floor, push through front heel."],
+["ht","Hip thrust","Barbell + bench","Legs","Upper back on bench, drive hips up, squeeze glutes at the top."],
+["lc","Leg curl","Leg curl machine","Legs","Pad above heels, curl to glutes, lower in 3 sec."],
+["le","Leg extension","Leg extension machine","Legs","Extend until straight, pause 1 sec, lower slowly, no swinging."],
+["calf","Standing calf raise","Calf raise machine","Legs","Rise fully, hold 1 sec, deep stretch at the bottom."],
+["su","Step-up","Bench + dumbbells","Legs","Whole foot on the box, drive through the heel, control the way down."],
+["plank","Plank","Floor mat","Core","Straight line head to heels, abs and glutes tight, no sagging."],
+["hkr","Hanging leg raise","Pull-up bar","Core","Straight arms, raise knees or legs to hip height, no swinging."],
+["cc","Cable crunch","Cable + rope","Core","Kneel, curl ribs toward pelvis, hips still, exhale on the squeeze."],
+["rt","Russian twist","Floor + dumbbell","Core","Lean back, feet up, rotate side to side with control."],
+["cr","Crunch","Floor mat","Core","Hands across chest, lift only the shoulder blades."]];
+var FM={
+bench:["Lie with eyes under the bar, feet flat, shoulder blades pinched down and back, slight arch, grip just wider than shoulders.","Unrack, lower to mid-chest in 2 sec with forearms vertical, touch lightly, press up and slightly back over the shoulders.","Bouncing the bar, elbows flared to 90 degrees, lifting hips, bending wrists back."],
+incl:["Set bench to 30-45 degrees, sit with dumbbells on thighs, kick them up, pinch shoulder blades.","Press up and slightly together, lower until elbows are just below the bench with forearms vertical.","Bench too steep (turns into shoulders), bouncing at the bottom, dumbbells drifting forward."],
+cpm:["Adjust the seat so handles are at mid-chest, back flat on the pad, feet planted.","Push until arms are nearly straight, return slowly to a chest stretch.","Shrugging shoulders, locking elbows hard, letting the weight stack slam."],
+dbp:["Lie flat, dumbbells at chest, wrists stacked over elbows.","Press up bringing dumbbells together, lower with elbows about 45 degrees from the body to a full stretch.","Elbows flared 90 degrees, uneven arms, dropping the weights fast."],
+fly:["Lie flat with dumbbells over chest, palms facing, slight elbow bend.","Open arms in a wide arc to a chest stretch, then hug a barrel back up.","Straightening arms, going too heavy, dropping very low."],
+cab:["Pulleys at shoulder height or above, one foot forward, slight forward lean.","Sweep hands together in front of chest with soft elbows, squeeze 1 sec, return slowly.","Swinging the body, letting hands travel behind the body."],
+pec:["Seat so handles are at chest height, back on the pad.","Bring pads together with soft elbows, squeeze, return with control.","Seat too low, shoulders rolling forward, heavy weight with short range."],
+push:["Hands under shoulders, body in one straight line from head to heels, core tight.","Lower chest to a fist above the floor with elbows about 45 degrees, push away fully.","Sagging hips, dropping head, half reps, flared elbows."],
+dl:["Bar over mid-foot, hip-width stance, grip outside knees, back flat, chest up, shins touching the bar.","Push the floor away, keep the bar against your legs, stand tall squeezing glutes; lower by hinging hips back.","Rounded back, bar drifting away, jerking the bar, leaning back at the top."],
+pu:["Set assistance on the stack, palms away, grip slightly wider than shoulders, shoulders down.","Pull elbows toward ribs until chin clears the bar, lower to straight arms.","Kicking legs, half reps, shrugging, staying on too much assistance for too long."],
+lpd:["Thighs locked under the pad, grip wider than shoulders, chest tall, lean back slightly.","Pull the bar to upper chest with elbows driving down, squeeze lats, return to a full stretch.","Pulling behind the neck, leaning far back, using momentum."],
+brow:["Hinge to about 45 degrees, back flat, bar hanging below knees, soft knees.","Pull the bar to lower ribs, squeeze shoulder blades, lower slowly.","Rounded back, standing up on each rep, pulling to the chest."],
+row:["Feet on platform, knees soft, sit tall, arms straight.","Pull handle to belly button with elbows back, squeeze blades 1 sec, return with control.","Rocking the torso, shrugging, rounding the back."],
+dbr:["One hand and knee on the bench, back flat, dumbbell hanging straight down.","Pull to your hip with elbow close to body, squeeze, lower fully.","Twisting the torso, jerking, short range."],
+sap:["Cable set high, step back, slight hinge, arms nearly straight.","Sweep the bar down to thighs using lats, pause, return slowly.","Bending elbows into a pushdown, using body weight."],
+hyp:["Hips just over the pad edge, feet locked, body in a line.","Hinge at hips, lower with a flat back, rise to a straight line and squeeze glutes.","Over-arching at the top, swinging, rounding the back."],
+ohp:["Bar at collarbone, grip just outside shoulders, glutes and core braced, feet hip width.","Press straight up, move head through at the top, lock out overhead, lower to collarbone.","Leaning back, flared ribs, bar looping forward."],
+dsp:["Seated or standing, dumbbells at shoulder height, elbows slightly forward.","Press up until arms are straight, lower to ear level under control.","Arching the back, clanging dumbbells, uneven pressing."],
+msp:["Seat so handles start at shoulder height, back flat on the pad.","Press up without locking elbows, lower slowly.","Arching the back, shrugging, bouncing."],
+lat:["Stand tall, dumbbells at sides, slight elbow bend, core tight.","Raise arms out to shoulder height leading with the elbows, lower in 2-3 sec.","Swinging, shrugging, raising above shoulder height, going too heavy."],
+face:["Cable at face height with rope, step back, arms straight.","Pull rope toward forehead with elbows high and wide, squeeze blades, return slowly.","Leaning back, pulling to the chest, heavy weight."],
+rdf:["Hinge forward with a flat back, dumbbells hanging, soft elbows.","Raise arms out to the sides to shoulder height, squeeze rear shoulders, lower slowly.","Swinging, using the traps, rounding the back."],
+fr:["Stand tall, dumbbells in front of thighs.","Raise arms to eye level with straight arms, lower with control.","Leaning back, swinging, going too high."],
+arn:["Dumbbells at chest, palms facing you.","Rotate palms outward as you press overhead, reverse on the way down.","Rushing the rotation, arching the back, heavy weight."],
+bcurl:["Stand tall, underhand grip shoulder width, elbows at your sides.","Curl up without moving elbows, squeeze at the top, lower in 2-3 sec.","Swinging the back, elbows drifting forward, dropping the weight."],
+idc:["Bench at 45 degrees, lie back, arms hanging straight down behind the body.","Curl up keeping upper arms still, squeeze, lower to a full stretch.","Elbows moving forward, bench too upright, half reps."],
+ham:["Stand tall, palms facing each other.","Curl to the shoulder without twisting, lower slowly.","Swinging, shrugging, elbows flaring."],
+prc:["Armpits against the top of the pad, arms on the pad, underhand grip.","Lower to nearly straight, curl up smoothly and squeeze.","Locking out hard, lifting hips, bouncing at the bottom."],
+ccur:["Face the machine, cable low, elbows at sides.","Curl up with steady tension, squeeze at the top, return slowly.","Leaning back, swinging the elbows."],
+conc:["Seated, elbow braced on inner thigh, arm hanging.","Curl slowly to the shoulder, squeeze 1 sec, lower under control.","Swinging, moving the shoulder, rushing."],
+cgb:["Lie as for bench press, hands about shoulder width, elbows tucked.","Lower to lower chest, press up focusing on the triceps.","Hands too narrow, flaring elbows, bouncing."],
+dip:["Grip the bars, support your body, lean slightly forward for chest or stay upright for triceps.","Lower until elbows are about 90 degrees, press up to straight arms.","Going too deep, shrugging, swinging legs. Use the assist machine if needed."],
+skc:["Lie on the bench, EZ bar over chest, arms vertical.","Bend elbows lowering the bar toward the forehead, extend back to vertical.","Elbows flaring, bar drifting, heavy weight."],
+tri:["Cable high with rope or bar, elbows pinned to sides, slight lean.","Push down until arms are straight, spread the rope, return until forearms are about 90 degrees.","Elbows rising, leaning heavily, shrugging."],
+ove:["Stand or sit, hold one dumbbell with both hands overhead.","Lower behind the head by bending elbows, extend up squeezing triceps.","Elbows flaring, arching the back, heavy weight."],
+bdp:["Hands on the bench edge behind you, legs extended or bent.","Lower until elbows are 90 degrees, press up.","Shrugging, going too low, hips too far from the bench."],
+squat:["Bar on upper back, feet shoulder width, toes slightly out, brace core, chest up.","Sit hips back and down until thighs are parallel, knees track over toes, drive up through heels.","Knees caving, heels lifting, rounded back, bouncing. Start with an empty bar."],
+lp:["Feet shoulder width on the platform, back and hips flat on the seat.","Lower until knees are about 90 degrees, press without locking knees.","Hips lifting off the seat, knees caving, locking knees, going too deep."],
+rdl:["Stand with the bar at thighs, soft knees, shoulders back.","Push hips back, slide the bar down thighs to mid-shin with a flat back, squeeze glutes to stand.","Rounded back, bending knees too much, bar drifting away from legs."],
+bss:["Rear foot on a bench, front foot a long step ahead.","Lower straight down until the front thigh is parallel, drive up through the front heel.","Front foot too close, knee caving, leaning far forward."],
+lunge:["Stand tall holding dumbbells at your sides.","Step long, lower the back knee near the floor, push through the front heel into the next step.","Short steps, knee caving, leaning forward."],
+ht:["Upper back on the bench, padded bar over hips, feet flat, knees bent.","Drive hips up until the body is straight, chin tucked, squeeze glutes 1 sec, lower.","Over-arching the lower back, feet too far or too near, bouncing."],
+lc:["Pad just above heels, knees in line with the machine pivot.","Curl heels toward glutes, pause, lower in 3 sec.","Lifting hips, jerking, short range."],
+le:["Pad on the lower shin, back against the seat.","Extend until straight, pause 1 sec, lower slowly.","Swinging, locking out hard, heavy weight."],
+calf:["Balls of feet on the platform, heels free, shoulders under pads.","Rise fully, hold 1 sec, lower to a deep stretch.","Bouncing, short range, bending the knees."],
+su:["Stand facing a knee-high box holding dumbbells.","Place the whole foot on the box, drive up through the heel, lower slowly.","Pushing off the back foot, leaning forward, a box that is too high."],
+plank:["Elbows under shoulders, body in a straight line, legs straight.","Tighten abs and glutes, breathe steadily, hold.","Sagging hips, raised hips, holding your breath."],
+hkr:["Hang with straight arms, shoulders pulled down.","Raise knees or legs to hip height or higher, lower slowly.","Swinging, using momentum, shrugging."],
+cc:["Kneel under a high cable, rope at forehead.","Curl ribs toward pelvis with hips still, exhale and squeeze.","Pulling with the arms, sitting back, moving the hips."],
+rt:["Sit, lean back slightly, feet up or down, hold weight at chest.","Rotate shoulders side to side with control.","Rounded back, rushing, moving only the arms."],
+cr:["Lie back, knees bent, hands across chest.","Lift shoulder blades off the floor, squeeze abs, lower slowly.","Pulling the neck, using momentum, lifting the whole back."]};
+var EK={};E.forEach(function(e){EK[e[0]]=e});
+var BP=["Chest","Back","Shoulders","Biceps","Triceps","Legs","Core"];
+var W={"Push":[["bench","3-4 x 8-10 | 90s"],["incl","3 x 10 | 75s"],["msp","3 x 10 | 75s"],["lat","3 x 12-15 | 60s"],["tri","3 x 12 | 60s"]],
+"Pull":[["lpd","3-4 x 8-10 | 90s"],["row","3 x 10 | 75s"],["dbr","3 x 10/arm | 60s"],["face","3 x 15 | 60s"],["bcurl","3 x 12 | 60s"]],
+"Legs + Core":[["squat","3-4 x 8-10 | 2 min"],["rdl","3 x 10 | 90s"],["lunge","3 x 10/leg | 75s"],["lc","3 x 12 | 60s"],["calf","3 x 15 | 45s"],["plank","3 x 30-60 sec | 45s"]],
+"Upper Body":[["ohp","3-4 x 10 | 90s"],["pu","3 x 8-10 | 90s"],["cpm","3 x 12 | 75s"],["row","3 x 12 | 60s"],["ham","2 x 12 | 60s"]],
+"Lower + Cardio":[["dl","3-4 x 8 | 2 min"],["lp","3 x 12 | 90s"],["su","3 x 10/leg | 60s"],["hkr","3 x 15 | 45s"]],"Rest":[]};
+var PT=["Push","Pull","Legs + Core","Rest","Upper Body","Lower + Cardio","Rest"];
+var NT=["Week 1: light weight, 3 sets, learn the form.","Week 2: add 2.5-5 kg or 1-2 reps where it felt easy.","Week 3: first exercise gets 4 sets, stop 1-2 reps before failure.","Week 4: same as week 3, make the last set the hardest."];
+var C=[
+["Incline treadmill walk","Incline 8-12%, speed 4.5-5.5 km/h, swing arms, do not hold rails. Best fat-loss cardio for beginners.","20-40 min","Easy-moderate",150,"treadmill"],
+["Jogging","Start 1 min jog, 1 min walk. Land softly, relaxed shoulders, talk-pace.","20-30 min","Moderate",300,"treadmill"],
+["Stationary cycling","Seat at hip height, slight knee bend at bottom. Keep resistance moderate, steady rpm 70-90.","20-40 min","Easy-moderate",250,"exercise bike"],
+["Rowing machine","Drive with legs, lean back slightly, pull handle to ribs, then reverse. Back flat.","15-25 min","Moderate-hard",280,"rowing machine"],
+["Elliptical","Stand tall, push and pull handles, smooth strides. Easy on knees.","20-30 min","Moderate",270,"elliptical machine"],
+["Stair climber","Light touch on rails, full foot on step, upright posture.","10-20 min","Hard",290,"stair climber machine"],
+["Skipping rope","Small hops on toes, wrists turn the rope, 30 sec on, 30 sec rest.","10-15 min","Hard",350,"skipping rope"],
+["HIIT intervals","30 sec hard + 60 sec easy on bike or treadmill, 8-10 rounds. Max 2 times a week.","15-20 min","Very hard",300,"hiit workout"]];
+var WU=[["A. Raise your heart rate (5 min)",[["Easy treadmill walk or bike","Build from slow to brisk","3-5 min"],["Jumping jacks","Land softly","30-45 sec"],["High knees","Quick, upright","30 sec"]]],
+["B. Upper-body mobility",[["Arm circles","Small to big, both directions","10 each way"],["Shoulder rolls","Slow and big","10 each way"],["Band pull-aparts","Squeeze shoulder blades","15 reps"],["Cat-cow","Round and arch spine slowly","10 reps"],["Thoracic rotation","On all fours, hand behind head, rotate","8 per side"],["Wrist circles","Both directions","10 each way"]]],
+["C. Lower-body mobility",[["Leg swings","Front-back and side-to-side, hold a rail","10 per leg"],["Hip circles","Big slow circles","10 each way"],["Bodyweight squats","Chest up, full depth","10-12 reps"],["Glute bridges","Squeeze at the top","12 reps"],["Walking lunges","Bodyweight, upright torso","8 per leg"],["Ankle circles","Both directions","10 each way"]]],
+["D. Ramp-up sets for the first exercise",[["Light set","40-50% of working weight","12-15 reps"],["Medium set","60-70% of working weight","8 reps"],["Heavy primer","80% of working weight","3 reps"]]]];
+var ST=[["Doorway chest stretch","Forearm on door frame, step through","30 sec/side"],["Lat stretch","Hold a rack, sit hips back","30 sec/side"],["Cross-body shoulder stretch","Pull arm across chest","30 sec/side"],["Overhead triceps stretch","Elbow up, press gently","30 sec/side"],["Biceps wall stretch","Palm on wall, turn body away","30 sec/side"],["Standing quad stretch","Heel to glute, knees together","30 sec/side"],["Seated hamstring stretch","Reach toward toes, back long","30 sec/side"],["Kneeling hip flexor stretch","Tuck pelvis, lean forward","30 sec/side"],["Figure-4 glute stretch","Ankle over knee, pull leg in","30 sec/side"],["Calf wall stretch","Back heel down, lean in","30 sec/side"],["Childs pose","Sit hips back, arms long","45 sec"],["Cobra stretch","Lie on belly, press chest up gently","30 sec"]];
+var F={roti:["Roti (1 medium)",100,3],rice:["Cooked rice (1 cup)",200,4],dal:["Dal (1 bowl)",150,9],paneer:["Paneer (100 g)",265,18],soya:["Soya chunks (50 g dry)",170,26],chole:["Chole / chana (1 bowl)",210,11],rajma:["Rajma (1 bowl)",200,9],curd:["Curd (1 bowl)",120,7],milk:["Milk (1 glass 250 ml)",150,8],egg:["Boiled egg (1)",78,6],omelette:["Omelette (2 eggs)",190,13],chicken:["Chicken breast cooked (100 g)",165,31],ccurry:["Chicken curry (1 bowl)",250,22],fish:["Fish cooked (100 g)",130,22],oats:["Oats (50 g)",190,7],banana:["Banana (1)",105,1],apple:["Apple (1)",95,0.5],peanuts:["Peanuts (30 g)",170,7],almond:["Almonds (10)",70,2.5],whey:["Whey protein (1 scoop)",120,24],idli:["Idli (2)",140,4],dosa:["Plain dosa (1)",130,3],poha:["Poha (1 plate)",250,5],upma:["Upma (1 plate)",230,5],sprouts:["Sprouts (1 bowl)",150,10],sabzi:["Mixed veg sabzi (1 bowl)",100,3],bread:["Brown bread (2 slices)",160,6],pbutter:["Peanut butter (1 tbsp)",95,4],salad:["Salad (1 plate)",40,2]};
+var MP={veg:[["Breakfast",[["oats",1],["milk",1],["banana",1],["almond",1]]],["Mid-morning",[["sprouts",1],["curd",1]]],["Lunch",[["roti",2],["dal",1],["sabzi",1],["paneer",1]]],["Evening",[["peanuts",1],["apple",1]]],["Dinner",[["roti",2],["rajma",1],["soya",1],["salad",1]]]],
+egg:[["Breakfast",[["omelette",1],["bread",1],["banana",1]]],["Mid-morning",[["sprouts",1],["curd",1]]],["Lunch",[["roti",2],["dal",1],["sabzi",1],["egg",2]]],["Evening",[["peanuts",1],["apple",1]]],["Dinner",[["roti",2],["chole",1],["egg",2],["salad",1]]]],
+nonveg:[["Breakfast",[["omelette",1],["bread",1],["banana",1]]],["Mid-morning",[["curd",1],["almond",1]]],["Lunch",[["roti",2],["ccurry",1],["sabzi",1]]],["Evening",[["egg",2],["apple",1]]],["Dinner",[["chicken",1.5],["rice",1],["sabzi",1],["salad",1]]]]};
+var P={age:25,sex:"m",h:170,w:70,act:1.55,goal:"lose",diet:"veg",gw:65,wk:12},T=[],tab=0,bp="Chest",day=1;
+try{T=JSON.parse(localStorage.getItem("gymT")||"[]")}catch(x){}
+function yt(s){return"https://www.youtube.com/results?search_query="+encodeURIComponent(s)}
+function im(s){return"https://www.google.com/search?tbm=isch&q="+encodeURIComponent(s)}
+function ico(e){e=e.toLowerCase();var t=e.indexOf("barbell")>-1?'<path d="M10 30h80M18 14v32M26 8v44M74 8v44M82 14v32"/>':e.indexOf("dumbbell")>-1?'<path d="M30 30h40M24 18v24M16 22v16M76 18v24M84 22v16"/>':(e.indexOf("cable")>-1||e.indexOf("rope")>-1)?'<path d="M20 8h60v44M20 8v44M50 8v22"/><circle cx="50" cy="38" r="6"/>':e.indexOf("machine")>-1?'<rect x="22" y="10" width="56" height="40" rx="6"/><path d="M36 10v40M50 24h20M50 36h20"/>':'<circle cx="50" cy="14" r="7"/><path d="M50 22v18M50 28l-16 10M50 28l16 10M50 40l-12 14M50 40l12 14"/>';return'<svg viewBox="0 0 100 60">'+t+'</svg>'}
+function img(n,e){n=n.replace(/"/g,"");return`<div class="ph" data-n="${n}"><span class="pn">${n}</span><img loading="lazy" alt="${n}" src="https://tse2.mm.bing.net/th?q=${encodeURIComponent(n+" "+e+" gym")}&w=600&h=400&c=7&rs=1&p=0" onerror="this.remove()"></div>`}
+function lk(n,e){return`<details class="steps" hidden></details><div class="lk"><button class="b y" onclick="playV(this,'${n.replace(/'/g,"")}')">▶ Play video here</button><a class="b" target="_blank" rel="noopener" href="${yt(n+" proper form how to")}">YouTube</a><a class="b" target="_blank" rel="noopener" href="${im(n+" "+e)}">🖼 More photos</a></div>`}
+function ecard(e,rank,x){return`<div class="c">${img(e[1],e[2])}<h3>${e[1]}</h3><div class="m">${e[2]}</div>${rank?`<span class="q">${rank}</span>`:""}${x?`<span class="q">${x}</span>`:""}<div class="tip"><b>Key cue:</b> ${e[4]}</div>${FM[e[0]]?`<div class="tip"><b>Setup:</b> ${FM[e[0]][0]}<br><b>Movement:</b> ${FM[e[0]][1]}<br><b>Avoid:</b> ${FM[e[0]][2]}<br><b>Breathing:</b> exhale on the effort, inhale on the easy part. Control the weight down for 2-3 sec.</div>`:""}${lk(e[1],e[2])}</div>`}
+function scard(it,ty){return`<div class="c">${img(it[0],ty)}<h3>${it[0]}</h3><div class="tip">${it[1]}</div><span class="q">${it[2]}</span>${lk(it[0],ty)}</div>`}
+var $=function(i){return document.getElementById(i)};
+var TN=["📅 Day plan","💪 Body parts","🏃 Cardio","🔥 Warm-up & Stretch","🥗 Diet","⚖️ Weight plan","🔗 Links"];
+TN.forEach(function(n,i){var b=document.createElement("button");b.textContent=n;b.onclick=function(){tab=i;go()};b.id="t"+i;$("nav").appendChild(b)});
+function go(){TN.forEach(function(n,i){$("t"+i).className=i==tab?"on":""});$("sub").innerHTML="";[vPlan,vBody,vCardio,vWarm,vDiet,vWeight,vLinks][tab]();attach()}
+function vPlan(){var h='<div class="row">';for(var d=1;d<=30;d++){var g=PT[(d-1)%7];h+=`<button class="d${d==day?" on":""}${g=="Rest"&&d<=28?" r":""}" onclick="day=${d};go()">${d}</button>`}h+="</div>";
+var g=PT[(day-1)%7],w=Math.min(3,Math.floor((day-1)/7));if(day==29)g="Push";if(day==30)g="Pull";
+h+=`<div class="box"><b>Day ${day}: ${g}</b><br>${g=="Rest"?"No lifting. Walk 20-30 min, stretch, drink 2.5-3 L water, sleep 7-8 hours.":"About 65 min: warm-up 8 min (Warm-up tab), lifting 50 min, stretch 5-7 min. "+(day>28?"Test day: note your best weights.":NT[w])}</div>`;
+h+='<div class="grid">'+W[g].map(function(a){return ecard(EK[a[0]],"",a[1])}).join("")+"</div>";
+if(g=="Lower + Cardio")h+=`<div class="box"><b>Cardio finisher:</b> 15-20 min incline treadmill walk (see Cardio tab).</div>`;$("main").innerHTML=h}
+function vBody(){$("sub").innerHTML='<div class="row">'+BP.map(function(p){return`<button class="${p==bp?"on":""}" onclick="bp='${p}';go()">${p}</button>`}).join("")+"</div>";
+var l=E.filter(function(e){return e[3]==bp});$("main").innerHTML=`<p class="s">${bp}: ${l.length} exercises, ordered from most effective (#1) to least. Do 2-3 from the top of the list per session.</p><div class="grid">`+l.map(function(e,i){return ecard(e,"#"+(i+1)+(i==0?" best":i==l.length-1?" easiest":""))}).join("")+"</div>"}
+function vCardio(){$("main").innerHTML=`<div class="box"><b>How to do cardio</b><br>Fat loss: 3 sessions of 30-40 min easy-moderate cardio per week, plus 1 short HIIT (15 min). Aim for 8,000-10,000 steps daily. Do cardio after weights or on a separate time. Zone check: you can talk in short sentences. Calories shown are rough for a 70 kg person per 30 min.</div><div class="grid">`+C.map(function(c){return`<div class="c">${img(c[0],c[5])}<h3>${c[0]}</h3><div class="tip">${c[1]}</div><span class="q">${c[2]}</span><span class="q">${c[3]}</span><span class="q">~${c[4]} kcal/30 min</span>${lk(c[0],c[5])}</div>`}).join("")+"</div>"}
+function vWarm(){var h="<h2>Warm-up (do this before lifting)</h2>";WU.forEach(function(s){h+=`<h2 style="font-size:16px">${s[0]}</h2><div class="grid">`+s[1].map(function(i){return scard(i,"exercise")}).join("")+"</div>"});
+h+='<h2>Stretching (after lifting, hold each stretch)</h2><div class="grid">'+ST.map(function(i){return scard(i,"stretch")}).join("")+"</div>";$("main").innerHTML=h}
+function calc(){var w=P.w,bmr=10*w+6.25*P.h-5*P.age+(P.sex=="m"?5:-161),t=bmr*P.act,k=t;if(P.goal=="lose")k=t-Math.min(500,t*.2);if(P.goal=="gain")k=t+300;k=Math.max(k,P.sex=="m"?1500:1200);
+var pro=Math.round(w*(P.goal=="lose"?2:1.8)),fat=Math.round(k*.25/9);return{bmr:Math.round(bmr),tdee:Math.round(t),k:Math.round(k),pro:pro,fat:fat,carb:Math.round((k-pro*4-fat*9)/4)}}
+function fld(id,l,v,o){return`<div><label>${l}</label>${o?`<select id="${id}">${o.map(function(x){return`<option value="${x[0]}"${x[0]==v?" selected":""}>${x[1]}</option>`}).join("")}</select>`:`<input id="${id}" type="number" value="${v}">`}</div>`}
+function readP(){P.age=+$("pa").value;P.sex=$("ps").value;P.h=+$("ph").value;P.w=+$("pw").value;P.act=+$("pc").value;P.goal=$("pg").value;P.diet=$("pd").value}
+function vDiet(){var c=calc(),h=`<div class="box"><b>Your details</b><div class="f">`+fld("pa","Age",P.age)+fld("ps","Sex",P.sex,[["m","Male"],["f","Female"]])+fld("ph","Height (cm)",P.h)+fld("pw","Weight (kg)",P.w)+fld("pc","Activity",P.act,[[1.2,"Desk job, little exercise"],[1.375,"Light (1-3 days)"],[1.55,"Moderate (4-5 days)"],[1.725,"Very active"]])+fld("pg","Goal",P.goal,[["lose","Lose fat"],["maintain","Maintain"],["gain","Gain muscle"]])+fld("pd","Diet type",P.diet,[["veg","Vegetarian"],["egg","Eggetarian"],["nonveg","Non-veg"]])+`</div><div class="row"><button class="on" onclick="readP();go()">Calculate my plan</button></div></div>`;
+h+=`<div class="box"><b>Your daily targets</b><br>Maintenance ${c.tdee} kcal | <b>Target ${c.k} kcal</b> | Protein ${c.pro} g | Carbs ${c.carb} g | Fat ${c.fat} g<br><span class="k">Estimated with the Mifflin-St Jeor formula. Drink 3 L water. Weigh weekly and adjust.</span></div>`;
+var pl=MP[P.diet],base=0;pl.forEach(function(m){m[1].forEach(function(i){base+=F[i[0]][1]*i[1]})});var f=c.k/base;
+h+=`<h2>Meal plan (${P.diet=="veg"?"Vegetarian":P.diet=="egg"?"Eggetarian":"Non-veg"}), scaled to ${c.k} kcal</h2><div class="grid">`;var tk=0,tp=0;
+pl.forEach(function(m){var k=0,p=0,li=m[1].map(function(i){var fd=F[i[0]],q=i[1]*f;k+=fd[1]*q;p+=fd[2]*q;return`${(Math.round(q*2)/2)} x ${fd[0]}`});tk+=k;tp+=p;h+=`<div class="c"><h3>${m[0]}</h3><p style="margin:6px 0;font-size:14px">${li.join("<br>")}</p><span class="q">${Math.round(k)} kcal</span><span class="q">${Math.round(p)} g protein</span></div>`});
+h+=`</div><div class="box">Plan total: <b>${Math.round(tk)} kcal, ${Math.round(tp)} g protein</b>. ${tp<c.pro*.85?"Protein is a bit low: add a whey scoop or extra "+(P.diet=="nonveg"?"chicken or eggs":"paneer or soya")+".":"Protein target met."}</div>`;
+var a=0,b=0;T.forEach(function(t){a+=F[t[0]][1]*t[1];b+=F[t[0]][2]*t[1]});
+h+=`<h2>Daily food tracker</h2><div class="box"><div class="f"><div><label>Food</label><select id="tf">${Object.keys(F).map(function(k){return`<option value="${k}">${F[k][0]} (${F[k][1]} kcal, ${F[k][2]} g)</option>`}).join("")}</select></div><div><label>Servings</label><input id="tq" type="number" step="0.5" value="1"></div></div><div class="row"><button class="on" onclick="addT()">Add</button><button onclick="T=[];sv();go()">Clear day</button></div>`;
+h+=`<table>${T.map(function(t,i){return`<tr><td>${F[t[0]][0]} x ${t[1]}</td><td>${Math.round(F[t[0]][1]*t[1])} kcal</td><td>${(F[t[0]][2]*t[1]).toFixed(1)} g</td><td><button onclick="T.splice(${i},1);sv();go()">x</button></td></tr>`}).join("")}</table>`;
+h+=`<p>Calories: <b>${Math.round(a)}</b> / ${c.k}</p><div class="bar"><i style="width:${Math.min(100,a/c.k*100)}%"></i></div><p>Protein: <b>${b.toFixed(0)} g</b> / ${c.pro} g</p><div class="bar"><i style="width:${Math.min(100,b/c.pro*100)}%"></i></div><p class="k">${a>c.k?"Over target by "+Math.round(a-c.k)+" kcal.":"Remaining: "+Math.round(c.k-a)+" kcal and "+Math.max(0,Math.round(c.pro-b))+" g protein."}</p></div>`;$("main").innerHTML=h}
+function sv(){try{localStorage.setItem("gymT",JSON.stringify(T))}catch(x){}}
+function addT(){var q=+$("tq").value||1;T.push([$("tf").value,q]);sv();go()}
+function vWeight(){var c=calc(),w=P.w,g=P.gw,wk=P.wk,h=`<div class="box"><b>Weight goal</b> <span class="k">(uses your details from the Diet tab)</span><div class="f">${fld("ww","Current weight (kg)",w)}${fld("wg","Goal weight (kg)",g)}${fld("wk","Weeks you want",wk)}</div><div class="row"><button class="on" onclick="P.w=+$('ww').value;P.gw=+$('wg').value;P.wk=+$('wk').value;go()">Make my plan</button></div></div>`;
+var d=w-g;if(Math.abs(d)<.5){h+='<div class="box">You are at your goal. Eat at maintenance ('+c.tdee+' kcal), train 3-4 days.</div>'}else{
+var lose=d>0,amt=Math.abs(d),minW=Math.ceil(amt/(w*(lose?.01:.005))),n=Math.max(wk,minW),rate=amt/n,adj=n!=wk,kc=lose?Math.max(c.tdee-rate*7700/7,P.sex=="m"?1500:1200):c.tdee+rate*7700/7;
+h+=`<div class="box"><b>${lose?"Lose":"Gain"} ${amt.toFixed(1)} kg in ${n} weeks</b>${adj?` <span class="k">(${wk} weeks was too fast to be safe, so it is set to ${n})</span>`:""}<br>Pace: ${rate.toFixed(2)} kg/week | Eat about <b>${Math.round(kc)} kcal/day</b> | Protein ${c.pro} g/day | Maintenance ${c.tdee} kcal</div>`;
+h+="<h2>Week-by-week target</h2><table><tr><th>Week</th><th>Weight</th></tr>";for(var i=0;i<=n;i+=n>16?2:1){h+=`<tr><td>${i}</td><td>${(lose?w-rate*i:w+rate*i).toFixed(1)} kg</td></tr>`}h+="</table>";
+h+=lose?`<h2>Workout plan for weight loss</h2><div class="box">Strength 4 days: Push, Pull, Legs + Core, Upper (see Day plan).<br>Cardio 3 days, 30-40 min incline walk or cycling, plus 1 HIIT of 15 min.<br>Steps 8,000-10,000 daily. 1-2 full rest days. Sleep 7-8 hours, water 3 L.<br>Keep protein high so you lose fat, not muscle. Weigh once a week, same day, same time.<br>If weight does not move for 2 weeks: cut 100 kcal or add 2,000 steps a day.</div>`:`<h2>Workout plan for weight gain</h2><div class="box">Strength 5 days (see Day plan), progressive overload each week.<br>Light cardio 1-2 days, 20 min walks. Eat in a small surplus, protein ${c.pro} g, sleep 8 hours.<br>If weight does not rise for 2 weeks: add 150 kcal a day.</div>`}$("main").innerHTML=h}
+function vLinks(){var t="",h="";function a(n,e){var v=yt(n+" proper form how to"),p=im(n+" "+e);t+=n+"\nVideo: "+v+"\nPhotos: "+p+"\n\n";h+=`<div><b>${n}</b><br>Video: <a target="_blank" rel="noopener" href="${v}">${v}</a><br>Photos: <a target="_blank" rel="noopener" href="${p}">${p}</a></div><br>`}
+E.forEach(function(e){a(e[1],e[2])});C.forEach(function(c){a(c[0],c[5])});WU.forEach(function(s){s[1].forEach(function(i){a(i[0],"exercise")})});ST.forEach(function(i){a(i[0],"stretch")});
+$("main").innerHTML=`<div class="row"><button class="on" id="cp">Copy all links</button></div><div class="box lt">${h}</div>`;$("cp").onclick=function(){var b=this;navigator.clipboard.writeText(t).then(function(){b.textContent="Copied!"},function(){b.textContent="Copy manually"})}}
+var DB=null,IX=[],BASE="https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/";
+var OV={"pec deck fly":"butterfly","overhead barbell press":"standing military press","shoulder press machine":"machine shoulder military press","chest press machine":"machine bench press","back extension":"hyperextensions back extensions","walking lunge":"dumbbell lunges","step-up":"dumbbell step ups","dips":"dips triceps version","leg curl":"lying leg curls","deadlift":"barbell deadlift","barbell bent-over row":"bent over barbell row","assisted pull-up":"pullups","push-up":"pushups","standing calf raise":"standing calf raises","crunch":"crunches","concentration curl":"concentration curls","hammer curl":"hammer curls","skull crusher":"ez bar skullcrusher","lateral raise":"side lateral raise","front raise":"front dumbbell raise","dumbbell fly":"dumbbell flyes","rear delt fly":"reverse flyes","bulgarian split squat":"single leg squat","arnold press":"arnold dumbbell press","hip thrust":"barbell hip thrust","leg extension":"leg extensions","incline treadmill walk":"walking treadmill","stationary cycling":"bicycling stationary","jogging":"jogging treadmill","rowing machine":"rowing stationary","elliptical":"elliptical trainer","skipping rope":"rope jumping","jumping jacks":"jumping jacks","high knees":"high knees"};
+function tk(x){return x.toLowerCase().replace(/-/g,"").replace(/[^a-z ]/g," ").split(/\s+/).filter(Boolean).map(function(w){return w.length>3?w.replace(/(es|s)$/,""):w})}
+function find(n){var q=tk(OV[n.toLowerCase()]||n),b=null,bs=0;IX.forEach(function(o){var h=0;q.forEach(function(w){if(o.t.indexOf(w)>-1)h++});var sc=h/q.length-.03*Math.max(0,o.t.length-q.length);if(sc>bs){bs=sc;b=o.e}});return bs>=.66?b:null}
+function attach(){if(!DB)return;document.querySelectorAll(".ph[data-n]:not([data-done])").forEach(function(el){el.dataset.done=1;var m=find(el.dataset.n);if(!m)return;
+var u=(m.images&&m.images.length?m.images:[m.id+"/0.jpg",m.id+"/1.jpg"]).slice(0,2);u.forEach(function(p,i){var im=document.createElement("img");im.className="fr"+(i?" f2":"");im.alt=m.name;im.src=BASE+p;im.onerror=function(){im.remove()};el.appendChild(im)});
+var d=el.parentNode.querySelector(".steps");if(d&&m.instructions&&m.instructions.length){d.innerHTML="<summary>Step-by-step</summary><ol>"+m.instructions.slice(0,8).map(function(t){return"<li>"+t+"</li>"}).join("")+"</ol>";d.hidden=false}})}
+function playV(b,n){var c=b.closest(".c"),box=c.querySelector(".vid");if(!box){box=document.createElement("div");box.className="vid";c.appendChild(box)}box.innerHTML='<p class="k">Loading video...</p>';
+var q=encodeURIComponent(n+" proper form how to"),H=["https://pipedapi.kavin.rocks","https://pipedapi.adminforge.de","https://api.piped.private.coffee"],i=0;
+(function t(){if(i>=H.length){box.innerHTML='<p class="k">Could not load the video here.</p><a class="b y" target="_blank" rel="noopener" href="'+yt(n+" proper form how to")+'">Open on YouTube</a>';return}
+fetch(H[i++]+"/search?q="+q+"&filter=videos").then(function(r){return r.json()}).then(function(j){var v=(j.items||[]).filter(function(x){return x.url&&x.url.indexOf("watch?v=")>-1})[0];if(!v)throw 0;var id=v.url.split("v=")[1].split("&")[0];box.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" allowfullscreen loading="lazy"></iframe>'}).catch(t)})()}
+fetch("https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json").then(function(r){return r.json()}).then(function(j){$("st").hidden=true;DB=j;IX=j.map(function(e){return{e:e,t:tk(e.name)}});attach()}).catch(function(){$("st").hidden=false;$("st").innerHTML="<b>Photos could not load.</b> This usually means the file is open inside a chat or email preview, or you are offline. Download the file and open it directly in Chrome or Edge with internet on."});
+setTimeout(function(){if(!DB){$("st").hidden=false;$("st").innerHTML="<b>Loading photos...</b> If nothing appears, download this file and open it directly in Chrome or Edge with internet on (not inside a chat preview)."}},5000);
+go();
+</script></body></html>
